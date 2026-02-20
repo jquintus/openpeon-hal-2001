@@ -1,0 +1,107 @@
+{
+  "cesp_version": "1.0",
+  "name": "hal_2001",
+  "display_name": "HAL 9000 (2001: A Space Odyssey)",
+  "version": "1.0.0",
+  "description": "I'm sorry, Dave. I'm afraid I can't do that. Audio clips from HAL 9000 in 2001: A Space Odyssey.",
+  "author": {
+    "name": "jq",
+    "github": "jq"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/good_evening.wav",
+          "label": "Good evening"
+        },
+        {
+          "file": "sounds/i_am_a_hal_9000_computer.wav",
+          "label": "I am a HAL 9000 computer"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/halfunc.wav",
+          "label": "I'm completely operational and all my circuits are functioning perfectly."
+        },
+        {
+          "file": "sounds/halmsg.wav",
+          "label": "There is a message for you."
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/completed.wav",
+          "label": "Completed"
+        },
+        {
+          "file": "sounds/halbye.wav",
+          "label": "This conversation can serve no purpose anymore. Goodbye."
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/cantdo.wav",
+          "label": "I can't do that, Dave"
+        },
+        {
+          "file": "sounds/icant.wav",
+          "label": "I'm afraid I can't do that"
+        },
+        {
+          "file": "sounds/humanerr.wav",
+          "label": "Human error"
+        },
+        {
+          "file": "sounds/hmnerror.wav",
+          "label": "This sort of thing has cropped up before and it has always been due to human error."
+        },
+        {
+          "file": "sounds/upset.wav",
+          "label": "HAL upset"
+        },
+        {
+          "file": "sounds/open_the_pod_bay_doors_hal_sorry_dave.wav",
+          "label": "I'm sorry, Dave. I'm afraid I can't do that."
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/are_you_quite_sure.wav",
+          "label": "Are you quite sure about that?"
+        },
+        {
+          "file": "sounds/entitled_to_an_answer.wav",
+          "label": "I'm entitled to an answer"
+        },
+        {
+          "file": "sounds/enough_info.wav",
+          "label": "I believe I have enough information"
+        },
+        {
+          "file": "sounds/its_puzzling_i_dont_think_ive_seen_anything_quite_like_this.wav",
+          "label": "It's puzzling, I don't think I've seen anything quite like this before"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/just_what_do_you_think_you_are_doing_dave.wav",
+          "label": "Just what do you think you are doing, Dave?"
+        }
+      ]
+    }
+  }
+}
